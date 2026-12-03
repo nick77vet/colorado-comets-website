@@ -25,6 +25,40 @@
       overflow-x: hidden;
     }
 
+    /* ── NAV ── */
+    .site-nav {
+      background: var(--black);
+      border-bottom: 2px solid var(--charcoal);
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .site-nav img {
+      height: 44px;
+      filter: drop-shadow(0 0 10px rgba(242,92,5,0.3));
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+    .nav-links a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cream);
+      text-decoration: none;
+      opacity: 0.6;
+      transition: opacity 0.2s, color 0.2s;
+    }
+    .nav-links a:hover { opacity: 1; color: var(--orange); }
+    .nav-links a.active { opacity: 1; color: var(--orange); }
+
     /* ── HERO ── */
     .hero {
       position: relative;
@@ -607,7 +641,6 @@
 <body>
 
   <nav class="site-nav">
-    <a href="index.html"><img src="Logo_3_transparent.png" alt="Colorado Comets"></a>
     <div class="nav-links">
       <a href="index.html" class="active">Home</a>
       <a href="about.html">About</a>
@@ -637,12 +670,10 @@
   <!-- SUPPORT BAND -->
   <div class="support-band">
     <div class="support-inner">
-      <div class="section-label">Support the Comets</div>
-      <h2 class="support-title">Enter the Sweepstakes!</h2>
+      <h2 class="support-title">Support the Comets</h2>
       <p class="support-body">We are raising money for tournament fees and equipment.<br>Are you a local business? Donate a prize and help our players.</p>
       <div class="support-btns">
         <a href="fundraising/comets-drawing-donate-page.html" class="support-link support-primary">Enter the Sweepstakes</a>
-        <a href="fundraising/comets-prize-donation-form.html" class="support-link">Donate a Prize</a>
       </div>
     </div>
   </div>
